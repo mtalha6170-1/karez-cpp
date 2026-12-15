@@ -1,0 +1,60 @@
+KAREZ-26 by Muhammad Talha Kamran, 602483
+>> ID 602483
+ID  = 602483
+N   = 12
+PCT = 69
+VAR = 1
+M   = 15
+Q   = 17500
+R   = 15
+C   = 22
+SM  = 5
+DIR = 3
+KW  = 4
+KB  = 3
+NR  = 8
+K   = 22
+P0 SIGNATURE = 900506759
+>> TESTMAP 5 5
+
+Flow map:
+> v v v v 
+> > v o < 
+> > o < < 
+> ^ ^ ^ ^ 
+> ^ ^ ^ ^ 
+
+Basin map:
+A A A B B 
+A A A B B 
+A A A A A 
+A A A A A 
+A A A A A 
+
+Name SinkRow SinkCol Height Type Cells Water
+A 2 2 520 NATURAL 21 0
+B 1 3 521 NATURAL 4 0
+
+Calls with memory = 48, calls without memory = 77
+>> TESTPIPES 4 4
+Plans by determinant = 3 (det calls 10)
+Plans by groups = 3 (groups checked 4)
+>> TESTPIPES 4 6
+Plans by determinant = 16 (det calls 10)
+Plans by groups = 16 (groups checked 20)
+>> TESTPIPES 5 10
+Plans by determinant = 125 (det calls 41)
+Plans by groups = 125 (groups checked 210)
+>> FIND
+ERROR: missing value
+>> XYZ
+ERROR: unknown command
+>> TESTMAP
+ERROR: missing value
+>> TESTMAP 0 5
+ERROR: bad number
+>> TESTPIPES
+ERROR: missing value
+>> TESTPIPES 1 2
+ERROR: bad number
+>> QUIT
